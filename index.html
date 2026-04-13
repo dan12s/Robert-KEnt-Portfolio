@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="nav">
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </header>
+
+    <!-- About -->
+    <section id="about" class="about">
+        <div class="home-inner">
+            <div class="profile-container">
+                <img src="pp.jpg" alt="My profile" class="profile-img" id="myProfile">
+            </div>
+            <h1>Hi, I'm Robert Kent Sayson</h1>
+            <p class="intro">
+                 <p>
+                I am a dedicated <strong>Frontend Developer</strong> and student at <strong>Cordova Public College</strong>, with a passion for crafting high-performance, accessible web interfaces. <br>
+                By bridging the gap between design and code, I transform complex ideas into intuitive, responsive digital experiences.
+            </p>
+        </div>
+    </section>
+
+   
+
+    <!-- Skills -->
+    <section id="skills" class="skills">
+        <h2>Skills</h2>
+        <div class="skills-grid">
+            <ul>
+                <li>Master on CSS</li>
+                <li>Master on HTML</li>
+                <li>Master on Debugging</li>
+                <li>Master on Coding</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+        <h2>Projects</h2>
+        <div class="projects">
+            <div class="class project-card">
+                <a href="https://webdevacti4.netlify.app/" target="_blank">Class Schedule</a>
+            </div>
+            <div class="class project-card">
+                <a href="https://actwebposter.netlify.app/" target="_blank">Web Poster</a>
+            </div>
+            <div class="class project-card">
+                <a href="https://activity-2-six.vercel.app/" target="_blank">Mini Website</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacts -->
+    <section id="contact" class="contact">
+        <h2>Contact Me</h2>
+
+        <form id="my-form">
+            <input type="text" id="full-name" placeholder="Name" required>
+            <input type="email" id="email-addres" placeholder="Email" required>
+            <textarea name="message" id="message-body" rows="5" placeholder="Your Message"></textarea>
+            <button type="submit" id="form-button">Send Message</button>
+        </form>
+    </section>
+
+</body>
+</html>
